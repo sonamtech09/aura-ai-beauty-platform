@@ -1,9 +1,9 @@
 export default function Navbar() {
   return (
-    <nav className="w-full flex items-center justify-between px-8 py-6 sticky top-0 bg-[#FAF7F2]/80 backdrop-blur z-50">
+    <nav className="w-full flex items-center justify-between px-8 lg:px-16 py-6 sticky top-0 bg-[#FAF7F2]/70 backdrop-blur-xl border-b border-black/5 z-50">
       
       <div>
-        <h1 className="font-[var(--font-playfair)] text-4xl font-bold">
+        <h1 className="font-[var(--font-playfair)] text-4xl font-semibold tracking-wide">
           AURA
         </h1>
       </div>
@@ -22,9 +22,9 @@ export default function Navbar() {
         </a>
       </div>
 
-      <button className="bg-black text-white px-5 py-2 rounded-full">
-        Login
-      </button>
+      <button className="bg-black text-white px-6 py-3 rounded-full hover:scale-105 transition-all duration-300 shadow-lg">
+  Beauty Passport
+</button>
     </nav>
   );
 }

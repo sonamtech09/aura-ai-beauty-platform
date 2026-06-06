@@ -93,18 +93,28 @@ if (
   return (
     <section className="max-w-5xl mx-auto px-6 py-24">
       <div className="text-center mb-12">
-        <h2 className="text-5xl font-medium">
+        <h2 className="font-[var(--font-playfair)] text-5xl md:text-6xl font-medium tracking-[-0.03em]">
           Create Your Beauty Passport
-        </h2>
-
-        <p className="text-gray-600 mt-4">
-          Answer a few questions and let AURA build your profile.
-        </p>
+          </h2>
+<p className="text-gray-600 mt-5 max-w-2xl mx-auto leading-relaxed text-lg">
+  Tell AURA about your occasion, style and preferences.
+  Our beauty intelligence engine will create a personalized beauty passport.
+</p>
       </div>
 
-      <div className="bg-white rounded-3xl p-10 border shadow-sm">
+      <div className="luxury-card rounded-[32px] p-10 md:p-14">
 
         {/* Gender */}
+        <div className="mb-10">
+  <div className="flex justify-between text-sm text-gray-500 mb-3">
+    <span>Beauty Profile Setup</span>
+    <span>Step 1 of 3</span>
+  </div>
+
+  <div className="h-2 bg-black/5 rounded-full overflow-hidden">
+    <div className="h-full w-1/3 bg-black rounded-full"></div>
+  </div>
+</div>
         <div className="mb-8">
           <label className="block mb-3 font-semibold">
             Who is this for?
@@ -113,7 +123,7 @@ if (
           <select
             value={gender}
             onChange={(e) => setGender(e.target.value)}
-            className="w-full border rounded-xl p-4"
+            className="w-full rounded-2xl border border-black/10 bg-white/70 backdrop-blur px-5 py-4 outline-none transition-all duration-300 focus:border-black"
           >
             <option value="">Select Gender</option>
             <option>Female</option>
@@ -130,7 +140,7 @@ if (
           <select
             value={occasion}
             onChange={(e) => setOccasion(e.target.value)}
-            className="w-full border rounded-xl p-4"
+            className="w-full rounded-2xl border border-black/10 bg-white/70 backdrop-blur px-5 py-4 outline-none transition-all duration-300 focus:border-black"
           >
             <option value="">Select Occasion</option>
 
@@ -161,7 +171,7 @@ if (
           <select
             value={style}
             onChange={(e) => setStyle(e.target.value)}
-            className="w-full border rounded-xl p-4"
+            className="w-full rounded-2xl border border-black/10 bg-white/70 backdrop-blur px-5 py-4 outline-none transition-all duration-300 focus:border-black"
           >
             <option value="">Select Style</option>
 
@@ -185,7 +195,7 @@ if (
 
         <button
           onClick={handleGenerate}
-          className="w-full bg-black text-white rounded-xl py-4"
+          className="w-full bg-black text-white rounded-2xl py-5 text-lg hover:scale-[1.01] transition-all duration-300 shadow-xl"
         >
           {loading
             ? "Generating Beauty Passport..."
@@ -193,10 +203,15 @@ if (
         </button>
 
         {showResult && (
-          <div className="mt-10 p-8 rounded-3xl border bg-[#FAF7F2]">
-            <h3 className="text-3xl font-semibold mb-6">
-              Your AI Beauty Passport
-            </h3>
+          
+          <div className="mt-10 luxury-card rounded-[32px] p-10">
+            <p className="text-sm uppercase tracking-[0.25em] text-[#B9923F] mb-3">
+  AURA Intelligence
+</p>
+
+<h3 className="font-[var(--font-playfair)] text-4xl mb-8">
+  Your AI Beauty Passport
+</h3>
 
             <p>
               Gender: <strong>{gender}</strong>

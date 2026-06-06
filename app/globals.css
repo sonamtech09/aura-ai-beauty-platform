@@ -131,3 +131,43 @@
 html {
   scroll-behavior: smooth;
 }
+body {
+  background: #faf7f2;
+  font-family: var(--font-inter);
+}
+
+::selection {
+  background: #d4af37;
+  color: white;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #faf7f2;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #d4af37;
+  border-radius: 999px;
+}
+
+.luxury-card {
+  background: rgba(255, 255, 255, 0.72);
+  backdrop-filter: blur(18px);
+  border: 1px solid rgba(255, 255, 255, 0.6);
+  box-shadow:
+    0 10px 40px rgba(0,0,0,0.05),
+    0 2px 8px rgba(0,0,0,0.03);
+}
+
+.gold-text {
+  color: #b9923f;
+}
+
+.section-title {
+  font-family: var(--font-playfair);
+  letter-spacing: -0.03em;
+}
